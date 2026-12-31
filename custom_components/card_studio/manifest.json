@@ -1,3 +1,3 @@
 { "domain": "card_studio", "name": "Card Studio", "version": "0.6.0", "config_flow": true, "single_config_entry": true,
   "dependencies": ["http", "frontend", "panel_custom"], "codeowners": [], "iot_class": "calculated",
-  "documentation": "https://github.com/OWNER/card-studio", "issue_tracker": "https://github.com/OWNER/card-studio/issues" }
+  "documentation": "https://github.com/ganget/card-studio", "issue_tracker": "https://github.com/ganget/card-studio/issues" }
